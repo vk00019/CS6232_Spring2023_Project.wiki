@@ -1,8 +1,14 @@
-Welcome to the CS6232_Spring2023_Project wiki!
+# **Welcome to the CS6232_Spring2023_Project wiki!**
 
-Link to the product backlog excel sheet:
+**Project Mock-ups link:**
+
+https://drive.google.com/file/d/1ENO7zHx66KmbQh29fxXYSL5MM8KcRJ3g/view?usp=sharing
+
+**Link to the product backlog excel sheet:**
 
 https://docs.google.com/spreadsheets/d/1YtkNU4llvf6h3-dYbFJ3LpuFOHu8fwzH/edit?usp=share_link&ouid=106369977973013521460&rtpof=true&sd=true
+
+**Link to Relational schema:**
 
 [Project_RelationalSchema.pdf](https://github.com/vk00019/CS6232_Spring2023_Project/files/11107443/Project_RelationalSchema.pdf)
 
