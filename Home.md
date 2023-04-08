@@ -1,5 +1,15 @@
 # **Welcome to the CS6232_Spring2023_Project wiki!**
 
+**Team Members:** 
+Vijay Kondapaneni, vk00019@my.westga.edu
+Sudheer Reddy Chintalapudi, sc00308@my.westga.edu
+Chandan Jaladi, cj00216@my.westga.edu
+Kavya Pasangulapati, kp00253@my.westga.edu
+
+**Purpose of Project:**
+
+
+
 **Project Mock-ups link:**
 
 https://drive.google.com/file/d/1ENO7zHx66KmbQh29fxXYSL5MM8KcRJ3g/view?usp=sharing
