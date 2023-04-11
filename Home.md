@@ -20,6 +20,6 @@ https://docs.google.com/spreadsheets/d/1YtkNU4llvf6h3-dYbFJ3LpuFOHu8fwzH/edit?us
 
 **Link to Relational schema:**
 
-[Project_RelationalSchema.pdf](https://github.com/vk00019/CS6232_Spring2023_Project/files/11107443/Project_RelationalSchema.pdf)
 
-![Project_RelationalSchema](https://user-images.githubusercontent.com/119898492/228720927-e5b02d57-7856-4210-87ad-082e6c41744c.jpg)
+[Project_RelationalSchema.pdf](https://github.com/vk00019/CS6232_Spring2023_Project/files/11196066/Project_RelationalSchema.pdf)
+![RelationalSchema](https://user-images.githubusercontent.com/119441612/231049800-fe44fe1b-d934-4b4d-8743-1e7785ec763e.JPG)
