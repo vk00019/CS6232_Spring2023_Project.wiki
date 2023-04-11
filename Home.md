@@ -23,3 +23,4 @@ https://docs.google.com/spreadsheets/d/1YtkNU4llvf6h3-dYbFJ3LpuFOHu8fwzH/edit?us
 
 [Project_RelationalSchema.pdf](https://github.com/vk00019/CS6232_Spring2023_Project/files/11196066/Project_RelationalSchema.pdf)
 
+![Project_RelationalSchema](https://user-images.githubusercontent.com/119441612/231050145-62b56bb3-16e0-4c50-89df-a4198f8ad7a6.jpg)
